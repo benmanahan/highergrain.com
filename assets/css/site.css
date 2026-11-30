@@ -165,8 +165,7 @@ h1, h2, h3 { letter-spacing: -.065em; }
 .grain-comparison tbody th { font-weight: 800; white-space: nowrap; }
 .grain-comparison tbody th span { color: var(--olive); font-size: .75rem; font-weight: 700; }
 .grain-comparison th:nth-child(2), .grain-comparison td:nth-child(2) { background: #e5edc7; font-weight: 900; }
-.comparison-basis { margin: 12px 0 3px; font-size: .77rem; line-height: 1.5; }
-.comparison-note { margin: 0; font-size: .77rem; line-height: 1.5; }
+.comparison-note { margin: 12px 0 0; font-size: .77rem; line-height: 1.5; }
 .comparison-note a { text-underline-offset: 2px; }
 .about-contact-wave { height: 65px; margin-top: -1px; background: #ffb16d; }
 .about-contact-wave svg { display: block; width: 100%; height: 100%; }
