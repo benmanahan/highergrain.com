@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Quinoa stalk</title>
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="#fff4e3"/>
+  <path d="M32 56V13M32 19l-5-4m5 8 6-5m-6 10-9-5m9 8 9-6m-9 11-7-4m7 7 8-6" fill="none" stroke="#28462e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31 49c-5-1-9-3-11-7 5-1 9 2 11 7Zm2 0c5-1 9-3 11-7-5-1-9 2-11 7Z" fill="#9aae68" stroke="#28462e" stroke-width="1.6" stroke-linejoin="round"/>
+  <g fill="#ef7e20">
+    <ellipse cx="32" cy="10" rx="3" ry="4"/>
+    <ellipse cx="27" cy="16" rx="3" ry="4" transform="rotate(-25 27 16)"/>
+    <ellipse cx="38" cy="17" rx="3" ry="4" transform="rotate(25 38 17)"/>
+    <ellipse cx="23" cy="23" rx="3" ry="4" transform="rotate(-30 23 23)"/>
+    <ellipse cx="32" cy="23" rx="3" ry="4"/>
+    <ellipse cx="41" cy="25" rx="3" ry="4" transform="rotate(30 41 25)"/>
+    <ellipse cx="25" cy="32" rx="3" ry="4" transform="rotate(-25 25 32)"/>
+    <ellipse cx="34" cy="31" rx="3" ry="4"/>
+    <ellipse cx="40" cy="34" rx="3" ry="4" transform="rotate(25 40 34)"/>
+  </g>
+</svg>

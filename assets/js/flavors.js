@@ -2,30 +2,25 @@ const flavorCards = [...document.querySelectorAll('.flavor-card')];
 const flavorStage = document.querySelector('.flavor-stage');
 const featuredImage = document.querySelector('#flavor-feature-image');
 const flavorTitle = document.querySelector('#flavor-title');
-const flavorDescription = document.querySelector('#flavor-description');
-const flavorCount = document.querySelector('#flavor-count');
 
 function selectFlavor(card) {
-  const name = card.querySelector('span').textContent.trim();
-  const image = card.querySelector('img');
+  const name = card.querySelector('.flavor-card-name').textContent.trim();
 
   flavorCards.forEach((option) => {
     option.setAttribute('aria-pressed', String(option === card));
   });
 
   flavorStage.dataset.activeFlavor = card.dataset.flavor;
-  featuredImage.src = image.getAttribute('src');
-  featuredImage.alt = `Illustrated placeholder for ${name} puffed quinoa cereal`;
+  featuredImage.src = card.dataset.featureImage;
+  featuredImage.alt = card.dataset.featureAlt;
   flavorTitle.textContent = name;
-  flavorDescription.textContent = card.dataset.description;
-  flavorCount.textContent = `${card.dataset.index} / 04`;
 
   featuredImage.classList.remove('flavor-reveal');
   void featuredImage.offsetWidth;
   featuredImage.classList.add('flavor-reveal');
 }
 
-if (flavorCards.length && flavorStage && featuredImage && flavorTitle && flavorDescription && flavorCount) {
+if (flavorCards.length && flavorStage && featuredImage && flavorTitle) {
   flavorCards.forEach((card, index) => {
     card.addEventListener('click', () => selectFlavor(card));
     card.addEventListener('keydown', (event) => {
